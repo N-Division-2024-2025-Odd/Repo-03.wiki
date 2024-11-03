@@ -1,19 +1,19 @@
 | questions | answers | objective | function | constraints |
 |-----------|---------|-----------|----------|-------------|
 |What is the size of the model?|Size of the model is 5 cubic ft| |yes| |
-|What is the weight of the model?|Weight of the model is 4kg||----------|-------------|
-|What is the mode of communication with the system?|wireless
-|What is the budget of the model?|Budget is 4000
-|What is the weight of the Ganapati?|Weight of the ganapati is 1.5kg
+|What is the weight of the model?|Weight of the model is 4kg||yes||
+|What is the mode of communication with the system?|wireless|yes|
+|What is the budget of the model?|Budget is 4000||yes|
+|What is the weight of the Ganapati?|Weight of the ganapati is 1.5kg||yes|
 |Does it transport the ganapathi to suitable depth?|Yes it transports ganapathi to suitable depth
 |What kind of propulltion moter is used?|DC motar
 |What is the range of the system?|Range is 30ft
 |Is it userfriendly?|Yes
 |Is it eco-friendly?|Yes
 |What is the working time of the machine?|The working time of machine is 1 hr
-|What is the speed of the system |
-|What are the dimensions of the machine?|
-|what is the min size of idol to be submerged?|
-|Is it made of toxic material or non-toxic material?|
-|What it detects?|
-|Does it follow the cultural constriants|
+|What is the speed of the system |Speed is 10km/hr
+|What are the dimensions of the machine?|5 cubic feet
+|what is the min size of idol to be submerged?|1 cubric feet
+|Is it made of toxic material or non-toxic material?|It must be made of non-toxic material
+|What it detects?|It detects the water level(depth)
+|Does it follow the cultural constriants|Yes
