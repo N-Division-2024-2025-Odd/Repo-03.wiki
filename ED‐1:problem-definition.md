@@ -17,3 +17,7 @@
 |Is it made of toxic material or non-toxic material?|It must be made of non-toxic material|||yes
 |What it detects?|It detects the water level(depth)|yes
 |Does it follow the cultural constriants|Yes|yes
+
+
+#problem definition
+The bot must be capable sensing the depth of water body, transport the idol to the suitable depth, safely submerging the idol into the water body and returning back to shore.
