@@ -19,5 +19,12 @@
 |Does it follow the cultural constriants|Yes|yes
 
 
-#problem definition
+#problem definition 1.1
 The bot must be capable sensing the depth of water body, transport the idol to the suitable depth, safely submerging the idol into the water body and returning back to shore.
+
+#problem definition 1.2
+The bot must be capable sensing the depth of water body, transport the idol to the suitable depth, safely submerging the idol into the water body and returning back to shore, it must be capable of traversing with speed 10 km/h. The bot must be defined in a user-friendly manner while being in cultural constraints
+
+#problem definition 1.3
+The bot must be capable sensing the depth of water body, transport the idol to the suitable depth, safely submerging the idol into the water body and returning back to shore,it must be capable of traversing with speed 10 km/h. The bot must be defined in a user-friendly manner while being in cultural constraints. It must be capable of working for 1 hour. Dimension must be less the 5 cubic feet.It must be work without technical difficulties for a min of 30 uses. It must be made from non toxic material. Everything must be done with in the budget of 5000 rupees.
+
