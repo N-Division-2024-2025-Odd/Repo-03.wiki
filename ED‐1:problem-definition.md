@@ -5,11 +5,11 @@
 |What is the mode of communication with the system?|wireless|yes|
 |What is the budget of the model?|Budget is 4000||yes|
 |What is the weight of the Ganapati?|Weight of the ganapati is 1.5kg||yes|
-|Does it transport the ganapathi to suitable depth?|Yes it transports ganapathi to suitable depth
-|What kind of propulltion moter is used?|DC motar
-|What is the range of the system?|Range is 30ft
-|Is it userfriendly?|Yes
-|Is it eco-friendly?|Yes
+|Does it transport the ganapathi to suitable depth?|Yes it transports ganapathi to suitable depth|||yes|
+|What kind of propulltion moter is used?|DC motar|||yes|
+|What is the range of the system?|Range is 30ft||yes|
+|Is it userfriendly?|Yes|yes|
+|Is it eco-friendly?|Yes|yes
 |What is the working time of the machine?|The working time of machine is 1 hr
 |What is the speed of the system |Speed is 10km/hr
 |What are the dimensions of the machine?|5 cubic feet
