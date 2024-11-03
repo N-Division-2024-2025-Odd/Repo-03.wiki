@@ -10,10 +10,10 @@
 |What is the range of the system?|Range is 30ft||yes|
 |Is it userfriendly?|Yes|yes|
 |Is it eco-friendly?|Yes|yes
-|What is the working time of the machine?|The working time of machine is 1 hr
-|What is the speed of the system |Speed is 10km/hr
-|What are the dimensions of the machine?|5 cubic feet
-|what is the min size of idol to be submerged?|1 cubric feet
-|Is it made of toxic material or non-toxic material?|It must be made of non-toxic material
-|What it detects?|It detects the water level(depth)
-|Does it follow the cultural constriants|Yes
+|What is the working time of the machine?|The working time of machine is 1 hr||yes
+|What is the speed of the system |Speed is 10km/hr||yes
+|What are the dimensions of the machine?|5 cubic feet||yes
+|what is the min size of idol to be submerged?|1 cubric feet||yes
+|Is it made of toxic material or non-toxic material?|It must be made of non-toxic material|||yes
+|What it detects?|It detects the water level(depth)|yes
+|Does it follow the cultural constriants|Yes|yes
