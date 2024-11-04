@@ -22,3 +22,6 @@ CONCEPT DESGINE
 |indicator |led indicator| led indicator |voice alert |LCD display
 |submerging mechanism| mini pulley| rack and piano | dropping mechanism | droping mechanisum
 |depth sensor|non contact radar sensor|submersable ultrasonic sensor|submersable ultrasonic sensor|non invasive ultrasonic sensor
+
+#function tree
+![Screenshot 2024-11-04 055256](https://github.com/user-attachments/assets/73dca7a3-963f-4609-903c-68c0e7a905b1)
