@@ -6,6 +6,6 @@ Task 1- Assign weights to the objectives
 |Use of standard parts|6
 |Cost|6
 
-task 2- pugh chart
+#task 2- pugh chart
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
 |-|-|-|-|-|
