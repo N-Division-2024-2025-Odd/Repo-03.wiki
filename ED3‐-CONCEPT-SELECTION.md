@@ -27,4 +27,10 @@ design 2
 ![3dfdb607-673e-45bc-ac51-93a7486860ad](https://github.com/user-attachments/assets/436ef80d-73a4-4b75-81d4-f125e96667da)
 
 design 3
+![2dc2b769-9e81-47a9-8462-84e2418449e7](https://github.com/user-attachments/assets/992d3fb5-0033-49ff-acc0-b8fae76369c6)
+
+design 4
+![0bb47b7d-f9ed-4ce0-9d74-5059f84a9197](https://github.com/user-attachments/assets/28b68403-8b16-4263-a1a7-bd286f1fc58a)
+
+
 
