@@ -34,6 +34,7 @@ design 4
 
 Task 3 justification
 |Design No.|Objective|Score Allocated|Justification for the Score|
+|--|--|--|--|
 |1|Safety|0|the idol may topple and fall|
 ||Ease of Use|0|controlling the drone is hard|
 ||Portability|0|it will light weight and easy to move |
