@@ -40,11 +40,11 @@ Task 3 justification
 ||Portability|0|it will light weight and easy to move |
 ||Use of Standard Parts|0|parts might not be standard and hard to get|
 ||Cost|0|the cost may be more then 5000|
-|2|Safety|||
-||Ease of Use|||
-||Portability|||
-||Use of Standard Parts|||
-||Cost|||
+|2|Safety|++|the boat having a dual hual is very stable|
+||Ease of Use|++|controling the boat is much easier then drone|
+||Portability|--|it can only move in water |
+||Use of Standard Parts|+|it only usees a dc and sero motars and some standar mechanisum parts|
+||Cost|++|5000|
 |3|Safety|||
 ||Ease of Use|||
 ||Portability|||
