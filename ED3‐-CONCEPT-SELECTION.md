@@ -45,13 +45,13 @@ Task 3 justification
 ||Portability|--|it can only move in water |
 ||Use of Standard Parts|+|it only usees a dc and sero motars and some standar mechanisum parts|
 ||Cost|++|5000|
-|3|Safety|||
-||Ease of Use|||
-||Portability|||
-||Use of Standard Parts|||
-||Cost|||
-|4|Safety|||
-||Ease of Use|||
-||Portability|||
-||Use of Standard Parts|||
-||Cost|||
+|3|Safety|+|it is more stable then drone but the momentum of transportation may damage the idol|
+||Ease of Use|+|you have to move keeiping the idol in mind|
+||Portability|-|it is not portabele as drone but more then boat|
+||Use of Standard Parts|++|it only usees a dc and sero motars and some standar mechanisum parts|
+||Cost|+|6000|
+|4|Safety|+|it is more stable then drone but the momentum of transportation may damage the idol|
+||Ease of Use|++|you have to move keeiping the idol in mind|
+||Portability|-|it is not portabele as drone but more then boat|
+||Use of Standard Parts|++|it only usees a dc and sero motars and some standar mechanisum parts|
+||Cost|+|5000|
