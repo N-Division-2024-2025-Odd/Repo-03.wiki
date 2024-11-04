@@ -9,4 +9,4 @@ Task 1- Assign weights to the objectives
 
 #task 2- pugh chart
 |Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
-|-|-|-|-|-|
+|--|--|--|--|-|
