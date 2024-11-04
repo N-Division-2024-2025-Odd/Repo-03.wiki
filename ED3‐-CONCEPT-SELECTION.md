@@ -11,3 +11,11 @@ Task 1- Assign weights to the objectives
 
 |Design Objectives |Weights |Design 1|Design 2|Design 3|Design 4|
 |--|--|--|--|--|--|
+|safety|9|datum|++|+|+|
+|ease of use|7|datum|++|+|+|
+|Portability|5|datum|--|-|-|
+|Use of standard parts|6|datum||||
+|Cost|6|datum||||
+|Score(+)||||||
+|Score (-)||||||
+|Total||||||
