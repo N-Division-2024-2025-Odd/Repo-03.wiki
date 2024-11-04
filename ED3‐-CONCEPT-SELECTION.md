@@ -5,13 +5,7 @@ Task 1- Assign weights to the objectives
 |Portability|5
 |Use of standard parts|6
 |Cost|6
-<html>
-<body>
-<!--StartFragment--><google-sheets-html-origin><style type="text/css"><!--td {border: 1px solid #cccccc;}br {mso-data-placement:same-cell;}--></style>
-Task 2 : Write Pugh chart for the 4 alternative designs shown in figures
---
 
-
-<!--EndFragment-->
-</body>
-</html>
+task 2- pugh chart
+|Design Objectives|Weights|Design 1|Design 2|Design 3|Design 4|
+|-|-|-|-|-|
