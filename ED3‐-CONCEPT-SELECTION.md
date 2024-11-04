@@ -23,4 +23,8 @@ Task 1- Assign weights to the objectives
 design 1
 ![f2b5fe21-3bd7-4aa0-9c9c-3dae172c08ce](https://github.com/user-attachments/assets/a166370a-6028-4a42-b344-8d4bd8815e29)
 
-design 1
+design 2
+![3dfdb607-673e-45bc-ac51-93a7486860ad](https://github.com/user-attachments/assets/436ef80d-73a4-4b75-81d4-f125e96667da)
+
+design 3
+
