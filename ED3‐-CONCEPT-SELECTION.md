@@ -32,5 +32,25 @@ design 3
 design 4
 ![0bb47b7d-f9ed-4ce0-9d74-5059f84a9197](https://github.com/user-attachments/assets/28b68403-8b16-4263-a1a7-bd286f1fc58a)
 
-
-
+Task 3 justification
+|Design No.|Objective|Score Allocated|Justification for the Score|
+|1|Safety|0|the idol may topple and fall|
+||Ease of Use|0|controlling the drone is hard|
+||Portability|0|it will light weight and easy to move |
+||Use of Standard Parts|0|parts might not be standard and hard to get|
+||Cost|0|the cost may be more then 5000|
+|2|Safety|||
+||Ease of Use|||
+||Portability|||
+||Use of Standard Parts|||
+||Cost|||
+|3|Safety|||
+||Ease of Use|||
+||Portability|||
+||Use of Standard Parts|||
+||Cost|||
+|4|Safety|||
+||Ease of Use|||
+||Portability|||
+||Use of Standard Parts|||
+||Cost|||
