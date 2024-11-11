@@ -1,5 +1,5 @@
 
-|function from users perspective| Functions from Designer perspective|
+|Function from users perspective| Functions from Designer perspective|
 |----|-----|
 |transportation of ganapathi idol| Propulsion 
 |visarjan of ganapathi idol| Direction control
@@ -23,5 +23,5 @@ CONCEPT DESGINE
 |submerging mechanism| mini pulley| rack and piano | dropping mechanism | droping mechanisum
 |depth sensor|non contact radar sensor|submersable ultrasonic sensor|submersable ultrasonic sensor|non invasive ultrasonic sensor
 
-#function tree
+#Function tree
 ![Screenshot 2024-11-04 055256](https://github.com/user-attachments/assets/73dca7a3-963f-4609-903c-68c0e7a905b1)
