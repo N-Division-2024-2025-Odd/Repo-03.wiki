@@ -1,11 +1,11 @@
-#activity 2.2 : subsystem list
+#Activity 2.2 : subsystem list
 |SL. No.|Subsystem|
 |--|--|
 |1|transportation system|
 |2|submersion system|
 |3|depth sensor|
 
-#activity 3: interaction details
+#Activity 3: interaction details
 
 |Subsystem 1|Subsystem 2|Subsystem 3|
 |--|---|--|
