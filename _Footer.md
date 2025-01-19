@@ -1,2 +1,0 @@
-# HOME 
-WELCOME TO THE  REPO-03 wiki!
