@@ -103,6 +103,22 @@ FLOW CHART
 
 
 
+Sl.No | Part Name | Specifications | Quantity
+-- | -- | -- | --
+1 | Arduino Mega 2560 R3 | Operating voltage:5V + Clockspeed:16Mhz + SRAM:8Kb + EEPROM:4Kb | 1
+2|L298 MOTOR DRIVER| Operating voltage: 12v + 2 channels |1
+3|DC MOTOR| 60 RPM| 3
+4|Wall Adapter Power Supply | 12VDC 2A | 1
+5|USB Cable A to B | - | 1
+6|Jumper Wire Pack-M/M | - | 2
+7| Male Headers Pack- Break-Away | - | 1
+8|SS304 Threaded Rod M8 Brass Round Flange Single Nut | 10mm OD(315mm length + 1.25mm Pitch | 2
+9|acrlyc sheet|25*30*6|2
+10|pinion|5*1|8
+11|motorclamp|-|3
+12|acrlyc sheet|25*4*0.4|1
+13|brass nut|8mm|1
+
 
 
 
