@@ -64,4 +64,26 @@ ON SHAPE MODELS
 ![Screenshot 2025-01-20 012655](https://github.com/user-attachments/assets/db56c6d4-a236-4d45-b7de-0577a1dccffb)
 
 
+4.NUT MOUNT
+
+![Screenshot 2025-01-20 012540](https://github.com/user-attachments/assets/b3002007-63cf-4849-bb7a-a3cf055a9ebd)
+
+
+5.RACK 
+
+
+![Screenshot 2025-01-20 012738](https://github.com/user-attachments/assets/b6005975-08f0-4429-9b0b-9343e599e946)
+
+
+6.PINION
+
+![Screenshot 2025-01-20 012738](https://github.com/user-attachments/assets/d79f471b-6a6e-4c31-a700-f5a2bb717baf)
+
+
+
+FINAL ONSHAPE MODEL
+
+![Screenshot 2025-01-20 014406](https://github.com/user-attachments/assets/d8832867-6258-4307-95f9-2637a0abb355)
+
+
 
