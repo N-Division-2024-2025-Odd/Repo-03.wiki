@@ -47,4 +47,21 @@ MOVABLE BLOCK
 
 ON SHAPE MODELS
 
+1.RIGID PLATFORM
+
+![Screenshot 2025-01-20 012622](https://github.com/user-attachments/assets/3cdbd0f7-fec8-4df8-9cb6-f28f553ec52a)
+
+
+2.MOUNTING PLATE
+
+
+![Screenshot 2025-01-20 012603](https://github.com/user-attachments/assets/83e4e84a-5424-409a-99c5-f084e3c1356a)
+
+
+3.LEAD SCREW
+
+
+![Screenshot 2025-01-20 012655](https://github.com/user-attachments/assets/db56c6d4-a236-4d45-b7de-0577a1dccffb)
+
+
 
