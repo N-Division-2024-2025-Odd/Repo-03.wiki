@@ -38,4 +38,8 @@ PUSHING BLOCK
 ![Screenshot 2025-01-20 005947](https://github.com/user-attachments/assets/c065b3df-ed0c-4bd8-9e0e-98aba128a2eb)
 
 
+MOVABLE BLOCK
+
+
+![Screenshot 2025-01-20 005954](https://github.com/user-attachments/assets/fadf23b9-3360-4022-9c7c-6ade924bfe3e)
 
