@@ -8,8 +8,9 @@ RIGID PLATFORM
 
 RACK AND PINION
 
+![Screenshot 2025-01-20 010829](https://github.com/user-attachments/assets/f557f92c-97de-4ec6-a135-8a27aa80b936)
 
-![image](https://github.com/user-attachments/assets/b314b8d3-1f1e-48c7-a9d3-0494ae412446)
+
 
 
 
@@ -42,4 +43,8 @@ MOVABLE BLOCK
 
 
 ![Screenshot 2025-01-20 005954](https://github.com/user-attachments/assets/fadf23b9-3360-4022-9c7c-6ade924bfe3e)
+
+
+ON SHAPE MODELS
+
 
