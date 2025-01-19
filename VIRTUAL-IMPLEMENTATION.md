@@ -77,13 +77,33 @@ ON SHAPE MODELS
 
 6.PINION
 
-![Screenshot 2025-01-20 012738](https://github.com/user-attachments/assets/d79f471b-6a6e-4c31-a700-f5a2bb717baf)
+![Screenshot 2025-01-20 020310](https://github.com/user-attachments/assets/16875c43-6302-4053-96da-0f5e5ab57371)
+
 
 
 
 FINAL ONSHAPE MODEL
 
 ![Screenshot 2025-01-20 014406](https://github.com/user-attachments/assets/d8832867-6258-4307-95f9-2637a0abb355)
+
+
+ONSHAPE MODEL 0
+
+![Screenshot 2025-01-20 015001](https://github.com/user-attachments/assets/aaab29dc-6b6b-45ba-b7b4-027f0dd8cbd1)
+
+
+CIRCUIT DIAGRAM
+
+![Screenshot 2025-01-20 021322](https://github.com/user-attachments/assets/c19bcd68-194e-472b-8e6f-fafe1b520a6b)
+
+
+FLOW CHART
+
+![image](https://github.com/user-attachments/assets/ffed1ae8-faff-4b9d-9e4f-cf0d6d8449d5)
+
+
+
+
 
 
 
