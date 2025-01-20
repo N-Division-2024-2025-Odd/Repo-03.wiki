@@ -13,7 +13,7 @@ Base-2
 
 # Sprint-3:
 Base-2
-Mechanism used in the subsystem:
+# Mechanism used in the subsystem:
 Lead screw mechanism
 
 ![S3](https://github.com/user-attachments/assets/66580d0d-a487-4d83-9c63-14084776ff0b)
