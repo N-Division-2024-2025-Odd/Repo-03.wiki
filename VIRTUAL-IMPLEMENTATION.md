@@ -118,6 +118,12 @@ Sl.No | Part Name | Specifications | Quantity
 11|motorclamp|-|3
 12|acrlyc sheet|25*4*0.4|1
 13|brass nut|8mm|1
+14 | M3 bolts | OTS | Ø8mm | 26 | -----
+15 | M3 nuts | OTS | Ø8mm | 26 | -----
+16 | Motor Brackets| 2 | -----
+17 | L clamps  | 2 inch | 5 | -----
+18 | Screws | Ø4mm | 28 | -----
+19|STUD ROD|6MM | 1
 
 
 
